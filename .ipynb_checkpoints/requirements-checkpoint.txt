@@ -1,0 +1,13 @@
+# Data handling
+pandas
+numpy
+
+# Machine learning
+scikit-learn
+tensorflow
+
+# Visualization
+matplotlib
+
+os Module
+argparse Module
